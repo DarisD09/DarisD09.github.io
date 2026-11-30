@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Daris Daniel Abad – Data Analyst</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#050816;--surface:rgba(18,27,48,.78);--ink:#eef2f8;--muted:#a3b0c8;--line:#27345a;--accent:#3cc4b4;--accent-ink:#06201c;--hi:#f2a93b;color-scheme:dark;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:calc(72px + env(safe-area-inset-top,0px));scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "IBM Plex Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque","IBM Plex Sans",system-ui,sans-serif;line-height:1.1;margin:0}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--hi);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+section{padding:72px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(28px,4vw,40px);font-weight:700;margin-bottom:28px;letter-spacing:-.01em}
+.hero{border-top:0;padding:96px 0 72px;min-height:90vh;min-height:90svh;display:flex;align-items:center;text-align:center}
+#net{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+main,footer{position:relative;z-index:1}
+.nav{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(5,8,22,.72);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+.navin{max-width:1040px;margin:0 auto;padding:0 24px;height:64px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{font:800 24px "Bricolage Grotesque","IBM Plex Sans",system-ui,sans-serif;color:#fff;text-decoration:none}
+.nav nav{display:flex;gap:26px;overflow-x:auto}
+.nav nav a{color:#c7d0e2;text-decoration:none;font-size:15px;white-space:nowrap}
+.nav nav a:hover,.nav nav a.on{color:#3cc4b4}
+#bar{position:absolute;left:0;top:env(safe-area-inset-top,0px);height:3px;width:100%;background:linear-gradient(90deg,#3cc4b4,#7aa2ff);transform:scaleX(0);transform-origin:left}
+@media (max-width:560px){.nav nav{gap:16px}.nav nav a{font-size:14px}}
+.hero .wrap{position:relative;z-index:1;width:100%}
+h1{font:800 clamp(36px,8vw,88px)/1.05 "Bricolage Grotesque","IBM Plex Sans",system-ui,sans-serif;letter-spacing:-.025em;margin:0}
+.subline{margin:20px 0 0;min-height:1.3em}
+.sub{font:700 clamp(20px,3.8vw,42px)/1.2 "Bricolage Grotesque","IBM Plex Sans",system-ui,sans-serif;background:linear-gradient(90deg,#3cc4b4,#7aa2ff);-webkit-background-clip:text;background-clip:text;color:transparent;display:inline-block}
+.caret{display:inline-block;width:3px;height:1em;background:#7aa2ff;margin-left:4px;vertical-align:-.15em;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.caret{animation:none}}
+.mail{display:inline-flex;align-items:center;gap:8px;margin-top:28px;color:#3cc4b4;font-size:18px;text-decoration:none}
+.chips{display:flex;justify-content:center;gap:10px 22px;flex-wrap:wrap;margin-top:16px;color:#a3b0c8;font-size:16px}
+.chips span{display:inline-flex;align-items:center;gap:8px}
+.hero svg.i{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.hero .btns{justify-content:center;margin-top:34px}
+.hero .btn.p{background:#3cc4b4;border-color:#3cc4b4;color:#06201c}
+.social{display:flex;justify-content:center;gap:20px;margin-top:30px}
+.social a{color:#a3b0c8;display:inline-flex}
+.social a:hover{color:#fff}
+.social svg{width:34px;height:34px;fill:currentColor}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 22px;border-radius:8px;font-weight:500;text-decoration:none;border:2px solid var(--accent)}
+.btn.p{background:var(--accent);color:var(--accent-ink)}
+.btn.s{color:var(--accent)}
+.chart{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px}
+.chart small{display:block;color:var(--muted);margin-top:10px;font-size:13px}
+.chart svg{width:100%;height:auto;display:block}
+.bar{fill:var(--line);transform-origin:bottom;transform-box:fill-box}
+.bar.hl{fill:var(--accent)}
+.flag{fill:var(--hi)}
+@media (prefers-reduced-motion:no-preference){.bar{animation:grow .9s cubic-bezier(.2,.7,.2,1) both}.bar:nth-child(2){animation-delay:.08s}.bar:nth-child(3){animation-delay:.16s}.bar:nth-child(4){animation-delay:.24s}.bar:nth-child(5){animation-delay:.32s}.bar:nth-child(6){animation-delay:.4s}.bar:nth-child(7){animation-delay:.48s}@keyframes grow{from{transform:scaleY(0)}}}
+.about p{max-width:68ch;margin:0 0 16px}
+.ledger{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:12px;background:var(--surface);margin-top:40px}
+.ledger div{padding:22px;border-right:1px solid var(--line)}
+.ledger div:last-child{border-right:0}
+.ledger b{display:block;font:800 34px "Bricolage Grotesque",sans-serif;color:var(--accent)}
+.ledger span{color:var(--muted);font-size:15px}
+.tl{list-style:none;margin:0;padding:0 0 0 26px;border-left:2px solid var(--line)}
+.tl li{position:relative;padding:0 0 38px}
+.tl li::before{content:"";position:absolute;left:-34px;top:8px;width:14px;height:14px;border-radius:50%;background:var(--accent);border:3px solid var(--bg)}
+.tl h3{font-size:22px;font-weight:700}
+.meta{color:var(--muted);font-size:15px;margin:4px 0 10px}
+.tl ul{margin:0;padding-left:20px;max-width:72ch}
+.tl li li{padding:0 0 6px;position:static}
+.tl li li::before{display:none}
+.cases{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.case{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:26px;display:flex;flex-direction:column}
+.case h3{font-size:22px;margin-bottom:14px}
+.case h4{margin:14px 0 2px;font-size:15px;color:var(--accent);font-weight:500}
+.case p{margin:0;font-size:16px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0;padding:0;list-style:none}
+.tags li{font-size:13px;padding:3px 11px;border:1px solid var(--line);border-radius:99px;color:var(--muted)}
+.case a.more{margin-top:18px;font-weight:500}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:28px}
+.skills h3{font-size:18px;margin-bottom:10px}
+.skills p{margin:0;color:var(--muted);font-size:16px}
+.cert{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px}
+.cert h3{font-size:18px;margin-bottom:8px}
+.cert ul{margin:0;padding-left:18px;color:var(--muted)}
+.h2i{display:flex;align-items:center;gap:14px}
+.h2i svg{width:34px;height:34px;flex:none;stroke:var(--accent);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:20px}
+.skc{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:24px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.skc h3{font-size:22px;margin:0}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:10px;margin-top:18px}
+.tile{--mx:50%;--my:50%;position:relative;overflow:hidden;appearance:none;font:inherit;color:var(--ink);background:rgba(5,8,22,.55);border:1px solid var(--line);border-radius:10px;padding:16px 8px 12px;display:flex;flex-direction:column;align-items:center;gap:10px;cursor:pointer;transition:transform .18s ease,border-color .18s ease}
+.tile::before{content:"";position:absolute;inset:0;background:radial-gradient(130px circle at var(--mx) var(--my),color-mix(in srgb,var(--c) 30%,transparent),transparent 70%);opacity:0;transition:opacity .2s ease}
+.tile:hover::before,.tile:focus-visible::before{opacity:1}
+.tile:hover,.tile:focus-visible{transform:translateY(-3px);border-color:var(--c)}
+.tile[aria-pressed="true"]{border-color:var(--c);box-shadow:inset 0 0 0 1px var(--c)}
+.tile svg{position:relative;width:30px;height:30px;stroke:var(--c);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tile img.logo{position:relative;width:32px;height:32px;object-fit:contain;margin:-1px 0}
+.tile span{position:relative;font-size:14px;line-height:1.25;text-align:center}
+.note{margin:16px 0 0;padding-top:12px;border-top:1px solid var(--line);min-height:4.2em;font-size:15px;color:var(--muted)}
+.note b{color:var(--ink);font-weight:500}
+.cr{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:10px}
+.cr li{display:flex;align-items:center;gap:14px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:rgba(5,8,22,.55)}
+.cr svg{flex:none;width:30px;height:30px;stroke:var(--c);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.cr b{display:block;font-weight:500}
+.cr small{color:var(--muted);font-size:14px}
+@media (prefers-reduced-motion:reduce){.tile,.tile::before{transition:none}.tile:hover,.tile:focus-visible{transform:none}}
+.xhead{text-align:center;margin-bottom:44px}
+.xhead h2{justify-content:center;margin:0}
+.xhead p{margin:12px auto 0;color:var(--muted);max-width:60ch}
+.xp{list-style:none;margin:0 auto;padding:0;max-width:900px;position:relative}
+.xp::before{content:"";position:absolute;left:11px;top:14px;bottom:14px;width:2px;background:linear-gradient(var(--accent),rgba(60,196,180,.2))}
+.xp>li{position:relative;padding:0 0 28px 56px}
+.xp>li:last-child{padding-bottom:0}
+.xp>li::before{content:"";position:absolute;left:3px;top:24px;width:18px;height:18px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 5px rgba(60,196,180,.18)}
+.xc{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:26px 28px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.xc h3{font-size:24px;margin:0}
+.xc .co{color:var(--accent);font-weight:500;margin:6px 0 2px}
+.xc .dt{color:var(--muted);font-size:15px;margin:0 0 14px}
+.xc .sm{margin:0 0 16px}
+.xc ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.xc ul li{position:relative;padding-left:20px;font-size:16px}
+.xc ul li::before{content:"";position:absolute;left:2px;top:.68em;width:6px;height:6px;border-radius:50%;background:var(--accent)}
+@media (max-width:560px){.xp::before{left:8px}.xp>li{padding-left:38px}.xp>li::before{left:0}.xc{padding:22px 20px}}
+.cases{grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:20px}
+.case{padding:30px 32px;border-radius:16px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.case:last-child:nth-child(odd){grid-column:1/-1}
+.case h3{font-size:26px;line-height:1.15;margin-bottom:18px}
+.case h4{margin:18px 0 4px;font-size:17px;font-weight:700;color:var(--accent)}
+.case p{font-size:16px;line-height:1.6;max-width:78ch}
+.tags{margin-top:22px}
+.tags li{font-size:14px;padding:5px 14px;background:rgba(60,196,180,.14);border:1px solid rgba(60,196,180,.38);color:#7fe3d6}
+.case a.more{display:inline-block;margin-top:20px;font-weight:500;text-decoration:none}
+.case a.more:hover{text-decoration:underline}
+#work .wrap{max-width:1240px}
+.case{padding:26px 28px}
+.case h3{font-size:23px;margin-bottom:14px}
+.case h4{margin:14px 0 3px;font-size:15px}
+.case p{font-size:15.5px;line-height:1.55;max-width:none}
+.tags{margin-top:18px}
+.tags li{font-size:13px;padding:4px 12px}
+.case a.more{margin-top:16px;font-size:15.5px}
+@keyframes glow{0%,100%{box-shadow:0 0 22px 0 var(--g1)}50%{box-shadow:0 0 44px 2px var(--g2)}}
+.skc,.xc,.case{--g1:rgba(60,196,180,.05);--g2:rgba(60,196,180,.16);animation:glow 5.5s ease-in-out infinite}
+.skc{--g1:color-mix(in srgb,var(--c) 6%,transparent);--g2:color-mix(in srgb,var(--c) 17%,transparent)}
+.skc:nth-child(2n),.case:nth-child(2n){animation-delay:-2.7s}
+.skc:nth-child(3n),.case:nth-child(3n){animation-delay:-1.3s}
+.xp>li:nth-child(2) .xc{animation-delay:-1.8s}
+.xp>li:nth-child(3) .xc{animation-delay:-3.4s}
+.xp>li:nth-child(4) .xc{animation-delay:-4.6s}
+@media (prefers-reduced-motion:reduce){.skc,.xc,.case{animation:none;box-shadow:0 0 28px var(--g1)}}
+@keyframes edge{0%,100%{border-color:var(--e1);box-shadow:inset 0 0 14px var(--i1),0 0 8px var(--i1)}50%{border-color:var(--e2);box-shadow:inset 0 0 24px var(--i2),0 0 14px var(--i2)}}
+.skc,.xc,.case{--e1:rgba(60,196,180,.2);--e2:rgba(60,196,180,.55);--i1:rgba(60,196,180,.04);--i2:rgba(60,196,180,.13);animation-name:edge}
+.skc{--e1:color-mix(in srgb,var(--c) 22%,transparent);--e2:color-mix(in srgb,var(--c) 58%,transparent);--i1:color-mix(in srgb,var(--c) 5%,transparent);--i2:color-mix(in srgb,var(--c) 15%,transparent)}
+@media (prefers-reduced-motion:reduce){.skc,.xc,.case{animation:none;border-color:var(--e1);box-shadow:inset 0 0 14px var(--i1)}}
+.beyond h2{display:flex;align-items:center;gap:14px}
+.beyond .spark{color:var(--accent);flex:none}
+.beyond .bl{margin:0 0 22px;color:var(--ink)}
+.bul{list-style:none;margin:0;padding:0}
+.bul li{position:relative;padding-left:22px;margin:0 0 16px;max-width:none}
+.bul li::before{content:"";position:absolute;left:2px;top:.72em;width:6px;height:6px;border-radius:50%;background:var(--accent)}
+.abgrid{display:grid;grid-template-columns:1.15fr 1fr;gap:40px;align-items:start}
+.abtxt p{max-width:none}
+.steps{padding:0 0 0 12px;background:none;border:0;box-shadow:none}
+.steps ol{list-style:none;margin:0;padding:0}
+.steps li{display:grid;grid-template-columns:36px 1fr;padding:22px 0;border-bottom:1px solid var(--line)}
+.steps li:last-child{border-bottom:0}
+.steps .n{font:700 15px "Bricolage Grotesque","IBM Plex Sans",system-ui,sans-serif;color:var(--accent);padding-top:3px}
+.steps h3{font-size:20px;margin:0 0 6px}
+.steps p{margin:0;max-width:none;color:var(--muted);font-size:16px;line-height:1.55}
+@media (max-width:860px){.abgrid{grid-template-columns:1fr;gap:28px}}
+.hero .btns{justify-content:center;flex-wrap:wrap}
+.btns .dl{display:inline-flex;align-items:center;gap:8px}
+.btns .dl .i{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.btn.ic{display:inline-flex;align-items:center;gap:10px}
+.btn.ic svg{width:20px;height:20px;flex:none}
+.btn.ic svg.st{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.mailnote{margin:16px 0 0;color:var(--muted);font-size:16px;user-select:all}
+.contact{text-align:left}
+.contact p{max-width:56ch;color:var(--muted);margin:0 0 26px}
+footer{padding:28px 0 40px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+@media (max-width:760px){.hero .grid{grid-template-columns:1fr}.ledger{grid-template-columns:1fr 1fr}.ledger div:nth-child(2){border-right:0}.ledger div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+</style>
+</head>
+<body>
+<script>
+(function(){
+ try{if("scrollRestoration" in history)history.scrollRestoration="manual";}catch(e){}
+ function top0(){var d=document.documentElement,p=d.style.scrollBehavior;d.style.scrollBehavior="auto";window.scrollTo(0,0);d.style.scrollBehavior=p;}
+ try{if(location.hash&&history.replaceState)history.replaceState(null,"",location.pathname+location.search);}catch(e){}
+ top0();
+ addEventListener("load",function(){top0();setTimeout(top0,60);setTimeout(top0,300);});
+ addEventListener("pageshow",top0);
+})();
+</script>
+<canvas id="net" aria-hidden="true"></canvas>
+<header class="nav"><div class="navin"><a class="logo" href="#top" aria-label="Back to top">DD.</a><nav aria-label="Primary"><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#work">Case studies</a><a href="#contact">Contact</a></nav></div><div id="bar"></div></header>
+<main>
+<section class="hero" id="top"><div class="wrap">
+  <h1>Daris Daniel Abad</h1>
+  <p class="subline"><span class="sub" id="typed">Data Analyst &amp; Automation Specialist</span><span class="caret" aria-hidden="true"></span></p>
+  <a class="mail" href="mailto:darisdnl@gmail.com"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>darisdnl@gmail.com</a>
+  <div class="chips"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>West Palm Beach, FL, USA</span></div>
+  <div class="btns"><a class="btn p" href="#work">View my work</a><a class="btn s dl" href="Daris_Daniel_Abad_Resume.pdf" download="Daris_Daniel_Abad_Resume.pdf"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg>Get my resume</a></div>
+  <div class="social">
+    <a href="https://github.com/DarisD09" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg></a>
+    <a href="https://www.linkedin.com/in/daris-daniel-a46417270/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg></a>
+  </div>
+</div></section>
+
+<section class="about" id="about"><div class="wrap">
+  <h2>About</h2>
+  <div class="abgrid"><div class="abtxt">
+  <p>I'm a Data Analyst passionate about turning raw data into clear, actionable insights that drive business performance, operational efficiency, and strategic decision making. I specialize in developing end to end analytics solutions, from SQL based data extraction, transformation, and modeling to interactive Power BI dashboards that turn complex datasets into meaningful, easy to understand insights.</p>
+  <p>Beyond analytics, I design and implement AI-powered automation solutions using n8n, integrating systems, streamlining workflows, eliminating repetitive tasks, and improving reporting efficiency. I enjoy working at the intersection of data analytics, artificial intelligence, automation, and business strategy. My goal is to build practical, scalable solutions that solve real business challenges.</p>
+  </div>
+  <aside class="steps" aria-label="How I work"><ol>
+    <li><span class="n">01</span><div><h3>Start with the business question</h3><p>Define what matters, who needs the answer, and which metrics will help.</p></div></li>
+    <li><span class="n">02</span><div><h3>Make the numbers trustworthy</h3><p>Validate the data, document assumptions, and reconcile results across tools.</p></div></li>
+    <li><span class="n">03</span><div><h3>Make the insight usable</h3><p>Build clear dashboards and explain the decisions the analysis can support.</p></div></li>
+  </ol></aside></div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+    <symbol id="g-sql" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M3 14h18M9 9v11"/></symbol>
+    <symbol id="g-ps" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m7 9 3 3-3 3M12 15h5"/></symbol>
+    <symbol id="g-json" viewBox="0 0 24 24"><path d="M9 4C7 4 6 5 6 7v2c0 1.5-1 2.5-2 3 1 .5 2 1.5 2 3v2c0 2 1 3 3 3M15 4c2 0 3 1 3 3v2c0 1.5 1 2.5 2 3-1 .5-2 1.5-2 3v2c0 2-1 3-3 3"/></symbol>
+    <symbol id="g-dax" viewBox="0 0 24 24"><path d="M18 5H6l6 7-6 7h12"/></symbol>
+    <symbol id="g-script" viewBox="0 0 24 24"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/></symbol>
+    <symbol id="g-db" viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></symbol>
+    <symbol id="g-snow" viewBox="0 0 24 24"><path d="M12 3v18M4.2 7.5l15.6 9M19.8 7.5l-15.6 9M9.5 4.5 12 7l2.5-2.5M9.5 19.5 12 17l2.5 2.5"/></symbol>
+    <symbol id="g-cloud" viewBox="0 0 24 24"><path d="M7 18a4 4 0 0 1-.5-7.97A5.5 5.5 0 0 1 17 8.5 4.75 4.75 0 0 1 17.5 18H7z"/></symbol>
+    <symbol id="g-bolt" viewBox="0 0 24 24"><path d="M13 3 5 13.5h6L10 21l8-10.5h-6z"/></symbol>
+    <symbol id="g-pie" viewBox="0 0 24 24"><path d="M12 3v9h9"/><path d="M20.5 15A9 9 0 1 1 9 3.5"/></symbol>
+    <symbol id="g-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 3v18M3 15h18"/></symbol>
+    <symbol id="g-sheet" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></symbol>
+    <symbol id="g-bars" viewBox="0 0 24 24"><path d="M5 20V11M12 20V4M19 20v-6"/></symbol>
+    <symbol id="g-cross" viewBox="0 0 24 24"><path d="M12 3v6M9 6h6M12 15v6M9 18h6M3 12h6M6 9v6M15 12h6M18 9v6"/></symbol>
+    <symbol id="g-branch" viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.2"/><circle cx="6" cy="18" r="2.2"/><circle cx="18" cy="8" r="2.2"/><path d="M6 8.2v7.6M18 10.2c0 3.8-5 4.3-10.2 6.4"/></symbol>
+    <symbol id="g-flow" viewBox="0 0 24 24"><path d="M4 8h12l-3-3M20 16H8l3 3"/></symbol>
+    <symbol id="g-filter" viewBox="0 0 24 24"><path d="M3 5h18l-7 8v6l-4-2v-4z"/></symbol>
+    <symbol id="g-nodes" viewBox="0 0 24 24"><circle cx="5" cy="12" r="2.2"/><circle cx="19" cy="6" r="2.2"/><circle cx="19" cy="18" r="2.2"/><path d="M7.2 12H11c3 0 3-6 5.8-6M11 12c3 0 3 6 5.8 6"/></symbol>
+    <symbol id="g-spark" viewBox="0 0 24 24"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4"/></symbol>
+    <symbol id="g-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></symbol>
+    <symbol id="g-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 5 5M8.5 11h5"/></symbol>
+    <symbol id="g-chip" viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/></symbol>
+    <symbol id="g-badge" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="m9 8.5 2 2 4-4M8.5 14 7 21l5-3 5 3-1.5-7"/></symbol>
+    <symbol id="g-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></symbol>
+  </defs></svg>
+  <h2 class="h2i"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5"/></svg>Technical skills and certificates</h2>
+  <div class="sk">
+    <div class="skc" style="--c:#7aa2ff"><h3>Languages and querying</h3>
+      <div class="tiles">
+        <button class="tile" type="button" aria-pressed="false" data-d="Joins, aggregations and CTEs for data preparation, validation and analysis."><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#g-sql"/></svg><span>SQL</span></button>
+        <button class="tile" type="button" aria-pressed="false" data-d="Measures and calculations behind Power BI reports."><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#g-dax"/></svg><span>DAX</span></button>
+        <button class="tile" type="button" aria-pressed="false" data-d="Command-line scripting for automating routine tasks."><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#g-ps"/></svg><span>PowerShell</span></button>
+        <button class="tile" type="button" aria-pressed="false" data-d="Structured data format for moving information between systems and workflows."><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#g-json"/></svg><span>JSON</span></button>
+        <button class="tile" type="button" aria-pressed="false" data-d="Automation inside Google Sheets and Google Workspace."><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#g-script"/></svg><span>Apps Script</span></button>
+      </div>
+      <p class="note" aria-live="polite">Hover or tap a tool for details.</p></div>
+    <div class="skc" style="--c:#3cc4b4"><h3>Databases and cloud</h3>
+      <div class="tiles">
+        <button class="tile" type="button" aria-pressed="false" data-d="Querying operational datasets for trends, performance and financial metrics."><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#g-db"/></svg><span>SQL Server</span></button>
+        <button class="tile" type="button" aria-pressed="false" data-d="Cloud data warehouse for storing and querying analytics data."><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#g-snow"/></svg><span>Snowflake</span></button>
+        <button class="tile" type="button" aria-pressed="false" data-d="Cloud services for data storage, querying and reporting."><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#g-cloud"/></svg><span>AWS</span></button>
+        <button class="tile" type="button" aria-pressed="false" data-d="Postgres-based backend for storing and serving data."><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#g-bolt"/></svg><span>Supabase</span></button>
+        <button class="tile" type="button" aria-pressed="false" data-d="AWS business intelligence service for dashboards and reports."><img class="logo" src="quicksight-teal.png" alt="" width="32" height="32"><span>QuickSight</span></button>
+      </div>
+      <p class="note" aria-live="polite">Hover or tap a tool for details.</p></div>
+    <div class="skc" style="--c:#f2a93b"><h3>BI, visualization and tools</h3>
+      <div class="tiles">
+        <button class="tile" type="button" aria-pressed="false" data-d="Interactive dashboards and KPI reporting for executives and managers."><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#g-bars"/></svg><span>Power BI</span></button>
+        <button class="tile" type="button" aria-pressed="false" data-d="Pivot tables, XLOOKUP and advanced formulas for analysis and reporting."><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#g-grid"/></svg><span>Excel</span></button>
+        <button class="tile" type="button" aria-pressed="false" data-d="Cleaning and reshaping data before it reaches a report."><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#g-filter"/></svg><span>Power Query</span></button>
+        <button class="tile" type="button" aria-pressed="false" data-d="Interactive data visualization and dashboards."><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#g-cross"/></svg><span>Tableau</span></button>
+        <button class="tile" type="button" aria-pressed="false" data-d="Shared spreadsheets and lightweight reporting."><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#g-sheet"/></svg><span>Google Sheets</span></button>
+        <button class="tile" type="button" aria-pressed="false" data-d="Automating recurring workflows across Microsoft tools."><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#g-flow"/></svg><span>Power Automate</span></button>
+        <button class="tile" type="button" aria-pressed="false" data-d="Version control and hosting for code and documentation."><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#g-branch"/></svg><span>Git and GitHub</span></button>
+      </div>
+      <p class="note" aria-live="polite">Hover or tap a tool for details.</p></div>
+    <div class="skc" style="--c:#b69cff"><h3>AI and automation</h3>
+      <div class="tiles">
+        <button class="tile" type="button" aria-pressed="false" data-d="Workflow automation that connects systems and removes manual reporting steps."><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#g-nodes"/></svg><span>n8n</span></button>
+        <button class="tile" type="button" aria-pressed="false" data-d="AI-assisted data enrichment and task automation inside workflows."><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#g-chip"/></svg><span>OpenAI API</span></button>
+        <button class="tile" type="button" aria-pressed="false" data-d="AI assistant for analysis, writing and building automations."><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#g-spark"/></svg><span>Claude</span></button>
+        <button class="tile" type="button" aria-pressed="false" data-d="AI assistant for research, drafting and problem solving."><img class="logo" src="openai-violet.png" alt="" width="32" height="32"><span>ChatGPT</span></button>
+        <button class="tile" type="button" aria-pressed="false" data-d="AI model for reasoning and coding help."><img class="logo" src="deepseek-violet.png" alt="" width="32" height="32"><span>DeepSeek</span></button>
+        <button class="tile" type="button" aria-pressed="false" data-d="AI coding environment with agent assistance for building and automating faster."><img class="logo" src="antigravity-violet.png" alt="" width="32" height="32"><span>Antigravity</span></button>
+        <button class="tile" type="button" aria-pressed="false" data-d="AI assistant for drafting, coding and working inside Microsoft tools."><img class="logo" src="copilot-violet.png" alt="" width="32" height="32"><span>Copilot</span></button>
+      </div>
+      <p class="note" aria-live="polite">Hover or tap a tool for details.</p></div>
+    <div class="skc" style="--c:#3cc4b4"><h3>Certificates</h3>
+      <ul class="cr">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#g-badge"/></svg><div><b>Google Data Analytics</b><small>Professional Certificate</small></div></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#g-badge"/></svg><div><b>Google Advanced Data Analytics</b><small>Professional Certificate</small></div></li>
+      </ul></div>
+    <div class="skc" style="--c:#7aa2ff"><h3>Languages</h3>
+      <ul class="cr">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#g-globe"/></svg><div><b>English</b><small>Fluent</small></div></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#g-globe"/></svg><div><b>Spanish</b><small>Fluent</small></div></li>
+      </ul></div>
+  </div>
+</div></section>
+
+<section id="experience"><div class="wrap">
+  <div class="xhead">
+    <h2 class="h2i"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18M10 13v2h4v-2"/></svg>Experience</h2>
+    <p>Reporting, data validation and automation across insurance sales, fintech, healthcare and pharmacy.</p>
+  </div>
+  <ol class="xp">
+    <li><article class="xc"><h3>Business Analyst</h3><p class="co">AccuQuote</p><p class="dt">April 2026 – Nov 2026</p>
+      <p class="sm">Built the pipelines, dashboards and automated reports that leadership, sales, operations and marketing relied on every day.</p>
+      <ul>
+        <li>Led company-wide reporting and business intelligence initiatives, developing automated reporting solutions and interactive dashboards to support executive leadership, sales management, operations, and marketing teams.</li>
+        <li>Designed and maintained end-to-end data pipelines, transforming raw data into structured datasets, analytical models, and Power BI dashboards using SQL, Power Query, and DAX.</li>
+        <li>Developed and distributed daily performance reports to the President, Vice President, and management teams, alongside hourly operational reports that provide visibility into sales activity, agent productivity, and key performance indicators.</li>
+        <li>Designed and deployed multiple Power BI dashboards covering sales performance, operational efficiency, agent productivity, dialing activity, lead generation, marketing costs, and application performance.</li>
+        <li>Automated recurring operational and management reports, eliminating repetitive manual reporting processes and saving managers hours of work each day.</li>
+        <li>Developed agent performance monitoring solutions to evaluate V2V activity, application submissions, and dialing efficiency, supporting management decisions regarding automatic versus manual dialing assignments.</li>
+        <li>Built marketing and lead performance analytics to monitor campaign effectiveness, lead demographics, acquisition costs, and contact rates, enabling data-driven operational and marketing decisions.</li>
+        <li>Collaborated with executives and department managers to translate business requirements into actionable KPIs, scalable reporting solutions, and performance monitoring tools.</li>
+      </ul></article></li>
+    <li><article class="xc"><h3>Data Analyst</h3><p class="co">MyBambu</p><p class="dt">Sept 2025 – Nov 2025</p>
+      <p class="sm">Kept CRM and campaign data accurate across Salesforce and Genesys, and delivered daily reporting to managers and directors.</p>
+      <ul>
+        <li>Queried and validated operational data across Salesforce and Genesys databases to ensure data accuracy and reporting integrity.</li>
+        <li>Performed data validation and deduplication across lead sources to ensure accurate campaign targeting and reporting.</li>
+        <li>Investigated campaign performance metrics and identified trends in contact rates and customer behavior.</li>
+        <li>Prepared structured datasets used for operational reporting and decision-making.</li>
+        <li>Delivered daily performance reports to managers and directors and discussed results in operational meetings.</li>
+        <li>Collaborated with marketing, operations, and IT teams to clarify data definitions and reporting requirements.</li>
+        <li>Documented reporting logic, business rules, and campaign setup processes to improve consistency and auditability.</li>
+        <li>Conducted data quality checks and deduplication processes to maintain accurate campaign and lead data within CRM systems.</li>
+      </ul></article></li>
+    <li><article class="xc"><h3>Data Analyst</h3><p class="co">AEI Care</p><p class="dt">May 2023 – Sept 2025</p>
+      <p class="sm">Reconciled and validated healthcare data across systems, and built the dashboards leadership used to track performance.</p>
+      <ul>
+        <li>Analyzed healthcare operational and financial datasets using SQL and Excel to identify discrepancies, trends, and process inefficiencies.</li>
+        <li>Performed data reconciliation and compliance validation across healthcare operational systems, identifying <strong>over $120K in reporting discrepancies</strong>.</li>
+        <li>Built Power BI dashboards for leadership to monitor operational performance, patient satisfaction metrics, and business KPIs.</li>
+        <li>Worked closely with healthcare operations and leadership to translate business questions into data analysis and reporting solutions.</li>
+        <li>Created and maintained SOP documentation and reporting logic for dashboards and analytical reports.</li>
+        <li>Validated data across EHR and partner systems to ensure accuracy and consistency in reporting.</li>
+        <li>Supported automation initiatives by improving data workflows and reporting processes.</li>
+      </ul></article></li>
+    <li><article class="xc"><h3>Data Analyst</h3><p class="co">Carefree Pharmacy</p><p class="dt">Jan 2022 – May 2023</p>
+      <p class="sm">Turned pharmacy transaction data into the reports and KPIs management used to run day-to-day operations.</p>
+      <ul>
+        <li>Queried pharmacy operational datasets using SQL Server to analyze product trends, operational performance, and financial metrics.</li>
+        <li>Built Power BI dashboards and Excel reports used by management to monitor KPIs and pharmacy operations.</li>
+        <li>Automated recurring reporting processes using Excel, improving reporting efficiency and reducing manual work.</li>
+        <li>Performed data reconciliation and quality checks to ensure accuracy of pharmacy transactional data.</li>
+        <li>Prepared datasets used by leadership for operational and financial decision-making.</li>
+      </ul></article></li>
+  </ol>
+</div></section>
+
+<section id="work"><div class="wrap">
+  <div class="xhead"><h2 class="h2i"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 12v4M12 11v5M15 13v3"/></svg>Case studies</h2><p>A selection of projects that show how I approach data quality, reporting and process improvement.</p></div>
+  <div class="cases">
+    <article class="case"><h3>Lab pricing and revenue recovery</h3>
+      <h4>Problem</h4><p>Lab order volume was high, but the markup on those orders looked far too low. Nothing was technically broken, but the numbers didn’t feel right.</p>
+      <h4>Solution</h4><p>Pulled historical lab order and pricing data with SQL to build a baseline, then compared our lab prices with other companies in a market analysis. That surfaced an earlier pricing change made without a full financial impact analysis. I used SQL to pinpoint when it happened and quantify its effect, and built a Power BI model showing revenue before and after the change by lab type and monthly order volume. I then analyzed which tests were ordered most often and used that to help renegotiate pricing and create custom lab packages with our main provider.</p>
+      <h4>Impact</h4><p>The analysis showed a significant revenue loss over a 13-month period. After the new pricing structure was put in place, lab revenue increased significantly over the following 16 months.</p>
+      <ul class="tags"><li>SQL</li><li>Power BI</li><li>Market analysis</li><li>Pricing analysis</li><li>Revenue analysis</li></ul>
+      <a class="more" href="#contact">Discuss this project</a>
+    </article>
+    <article class="case"><h3>Executive reporting and BI</h3>
+      <h4>Problem</h4><p>Leadership, sales, operations and marketing needed timely visibility into performance, and reports were being assembled by hand.</p>
+      <h4>Solution</h4><p>Built end-to-end pipelines in SQL, Power Query and DAX, deployed multiple Power BI dashboards, and automated the recurring daily and hourly reports.</p>
+      <h4>Impact</h4><p>The President, VP and managers received daily and hourly reporting on sales activity, agent productivity and KPIs, and managers no longer had to spend hours each day on manual reports.</p>
+      <ul class="tags"><li>SQL</li><li>Power BI</li><li>DAX</li><li>Power Query</li><li>Automation</li></ul>
+      <a class="more" href="#contact">Discuss this project</a>
+    </article>
+    <article class="case"><h3>Outbound contact center performance</h3>
+      <h4>Problem</h4><p>Management needed evidence to decide between automatic and manual dialing assignments, and to understand which campaigns and agents performed best.</p>
+      <h4>Solution</h4><p>Cleaned and categorized call data in SQL, defined reliable KPIs for contact rate, productivity and campaign performance, and visualized them in Power BI. The dataset logic and methodology are documented so the analysis can be reproduced.</p>
+      <h4>Impact</h4><p>Dialing and agent-performance monitoring that supports staffing and dialing decisions with data.</p>
+      <ul class="tags"><li>SQL</li><li>Power BI</li><li>Data modeling</li><li>Operational analytics</li></ul>
+      <a class="more" href="https://github.com/DarisD09/Outbound-Contact-Center-Performance-Efficiency-Analysis" target="_blank" rel="noopener">View the project on GitHub</a>
+    </article>
+    <article class="case"><h3>Healthcare data reconciliation</h3>
+      <h4>Problem</h4><p>Financial and operational data lived across EHR and partner systems, and numbers didn’t always agree.</p>
+      <h4>Solution</h4><p>Reconciled and validated data across systems with SQL and Excel, documented reporting logic in SOPs, and built Power BI dashboards for leadership covering operational performance and patient satisfaction.</p>
+      <h4>Impact</h4><p>Identified more than $120K in reporting discrepancies and gave leadership dashboards backed by documented, auditable logic.</p>
+      <ul class="tags"><li>SQL</li><li>Excel</li><li>Power BI</li><li>Data validation</li><li>SOPs</li></ul>
+      <a class="more" href="#contact">Discuss this project</a>
+    </article>
+    <article class="case"><h3>Client onboarding bottleneck analysis</h3>
+      <h4>Problem</h4><p>Complaints about delays in the new client onboarding process were growing, but no one was sure where the slowdown was.</p>
+      <h4>Solution</h4><p>Pulled data from across the workflow, including form completion times, appointment scheduling and response times from different departments, then used Excel and Power BI to map each step and visualize where things were slowing down. The analysis showed that many of the delays came from one manual data entry step. I presented the findings to the team and recommended automating part of that step and reassigning some responsibilities.</p>
+      <h4>Impact</h4><p>After the changes, onboarding time dropped by about 32%.</p>
+      <ul class="tags"><li>Excel</li><li>Power BI</li><li>Process analysis</li><li>Workflow mapping</li><li>Automation</li></ul>
+      <a class="more" href="#contact">Discuss this project</a>
+    </article>
+    <article class="case"><h3>Duplicate appointment records</h3>
+      <h4>Problem</h4><p>While preparing a monthly report, total patient appointments came in far higher than in previous months, and the increase didn’t make sense.</p>
+      <h4>Solution</h4><p>Used SQL to validate the raw data and check for duplicates and unexpected joins, which confirmed that a data import issue was duplicating some records. In Excel I isolated the affected records, validated counts with pivot tables and confirmed the correct totals. I then documented the root cause, updated the logic to prevent duplicates and added a simple validation check to the monthly process.</p>
+      <h4>Impact</h4><p>Corrected the totals and added a safeguard to the monthly process, so the same problem would be caught going forward.</p>
+      <ul class="tags"><li>SQL</li><li>Excel</li><li>Pivot tables</li><li>Data validation</li><li>Root cause analysis</li></ul>
+      <a class="more" href="#contact">Discuss this project</a>
+    </article>
+  </div>
+</div></section>
+
+<section class="beyond" id="beyond"><div class="wrap">
+  <h2><svg class="spark" viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 4l1.8 5.2L17 11l-5.2 1.8L10 18l-1.8-5.2L3 11l5.2-1.8z"/><path d="M19 3v4M17 5h4"/><path d="M19 17v4M17 19h4"/></svg>Beyond the Data</h2>
+  <p class="bl">The principles and interests that shape how I work.</p>
+  <ul class="bul">
+    <li>I believe in clear communication, turning messy, complex data into dashboards and reports that any team can understand.</li>
+    <li>I'm always building small automation tools, workflows and validation checks that cut out repetitive manual work.</li>
+    <li>I enjoy exploring new AI tools and finding practical ways to use them in everyday analytics and reporting.</li>
+  </ul>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <h2>Let’s talk about your data</h2>
+  <p>If your team needs dashboards people trust, cleaner data, or less manual reporting, I’d like to hear about it.</p>
+  <div class="btns">
+    <a class="btn p ic" id="email2" href="#" hidden><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>Email me</span></a>
+    <a class="btn s ic" id="linkedin" href="#" hidden target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg><span>LinkedIn</span></a>
+    <a class="btn s ic" href="https://github.com/DarisD09" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg><span>GitHub</span></a>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap">© 2026 Daris Daniel Abad · Data Analyst</div></footer>
+<script>
+// Add your contact details here; empty values keep the buttons hidden.
+var CONTACT={email:"darisdnl@gmail.com",linkedin:"https://www.linkedin.com/in/daris-daniel-a46417270/"};
+(function(){
+ var e=document.getElementById("email2"),l=document.getElementById("linkedin");
+ if(CONTACT.email){e.href="mailto:"+CONTACT.email;e.hidden=false;}
+ if(CONTACT.linkedin){l.href=CONTACT.linkedin;l.hidden=false;}
+})();
+(function(){
+ var reduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+ var t=document.getElementById("typed"),full=t.textContent;
+ if(!reduce){t.textContent="";var i=0;(function step(){t.textContent=full.slice(0,++i);if(i<full.length)setTimeout(step,70);})();}
+ var c=document.getElementById("net"),x=c.getContext("2d"),W,H,P=[],M={x:0,y:0,on:false},R=140,RR=R*R,GG=200*200;
+ addEventListener("pointermove",function(e){M.x=e.clientX;M.y=e.clientY;M.on=true;},{passive:true});
+ addEventListener("pointerup",function(e){if(e.pointerType==="touch")M.on=false;});
+ document.documentElement.addEventListener("mouseleave",function(){M.on=false;});
+ function size(){var d=window.devicePixelRatio||1,k,j,m,cx,cy;W=innerWidth;H=innerHeight;c.width=W*d;c.height=H*d;x.setTransform(d,0,0,d,0,0);P=[];var cl=Math.max(5,Math.round(W*H/90000));for(k=0;k<cl&&P.length<220;k++){cx=Math.random()*W;cy=Math.random()*H;m=6+Math.floor(Math.random()*8);for(j=0;j<m;j++)P.push({x:Math.min(W,Math.max(0,cx+(Math.random()-.5)*220)),y:Math.min(H,Math.max(0,cy+(Math.random()-.5)*220)),vx:(Math.random()-.5)*.25,vy:(Math.random()-.5)*.25});}}
+ function draw(){x.clearRect(0,0,W,H);for(var a=0;a<P.length;a++){var p=P[a];if(!reduce){if(p.bx===undefined){p.bx=p.vx;p.by=p.vy;}
+   if(M.on){var mx=p.x-M.x,my=p.y-M.y,md=mx*mx+my*my;if(md<RR&&md>1){var dm=Math.sqrt(md),f=(1-dm/R)*.9;p.vx+=mx/dm*f;p.vy+=my/dm*f;}}
+   p.vx+=(p.bx-p.vx)*.03;p.vy+=(p.by-p.vy)*.03;
+   var sp=p.vx*p.vx+p.vy*p.vy;if(sp>9){var sc=3/Math.sqrt(sp);p.vx*=sc;p.vy*=sc;}
+   p.x+=p.vx;p.y+=p.vy;
+   if(p.x<0){p.x=0;p.vx=Math.abs(p.vx);p.bx=Math.abs(p.bx);}else if(p.x>W){p.x=W;p.vx=-Math.abs(p.vx);p.bx=-Math.abs(p.bx);}
+   if(p.y<0){p.y=0;p.vy=Math.abs(p.vy);p.by=Math.abs(p.by);}else if(p.y>H){p.y=H;p.vy=-Math.abs(p.vy);p.by=-Math.abs(p.by);}}
+  for(var b=a+1;b<P.length;b++){var q=P[b],dx=p.x-q.x,dy=p.y-q.y,dd=dx*dx+dy*dy;if(dd<14400){x.strokeStyle="rgba(122,162,255,"+(.35*(1-dd/14400))+")";x.beginPath();x.moveTo(p.x,p.y);x.lineTo(q.x,q.y);x.stroke();}}
+  if(M.on&&!reduce){var gx=p.x-M.x,gy=p.y-M.y,gd=gx*gx+gy*gy;if(gd<GG){x.strokeStyle="rgba(60,196,180,"+(.75*(1-gd/GG))+")";x.beginPath();x.moveTo(p.x,p.y);x.lineTo(M.x,M.y);x.stroke();}}
+  x.fillStyle="rgba(60,196,180,.8)";x.beginPath();x.arc(p.x,p.y,2,0,6.283);x.fill();}
+  if(M.on&&!reduce){x.fillStyle="rgba(60,196,180,.9)";x.beginPath();x.arc(M.x,M.y,3,0,6.283);x.fill();}
+  if(!reduce)requestAnimationFrame(draw);}
+ var lw=innerWidth;size();draw();window.addEventListener("resize",function(){if(innerWidth!==lw){lw=innerWidth;size();if(reduce)draw();}});
+ var bar=document.getElementById("bar");
+ function prog(){var h=document.documentElement.scrollHeight-innerHeight;bar.style.transform="scaleX("+(h>0?Math.min(1,scrollY/h):0)+")";}
+ addEventListener("scroll",prog,{passive:true});addEventListener("resize",prog);prog();
+ var links={};document.querySelectorAll(".nav nav a").forEach(function(a){links[a.getAttribute("href").slice(1)]=a;});
+ if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(en){var a=links[en.target.id];if(a)a.classList.toggle("on",en.isIntersecting);});},{rootMargin:"-45% 0px -50% 0px"});Object.keys(links).forEach(function(id){var s=document.getElementById(id);if(s)io.observe(s);});}
+})();
+(function(){
+ document.querySelectorAll(".skc").forEach(function(card){
+  var note=card.querySelector(".note");if(!note)return;
+  var base=note.textContent,tiles=card.querySelectorAll(".tile");
+  function show(t){note.textContent="";var b=document.createElement("b");b.textContent=t.querySelector("span").textContent;note.appendChild(b);note.appendChild(document.createTextNode(" – "+t.getAttribute("data-d")));}
+  function rest(){var p=card.querySelector('.tile[aria-pressed="true"]');if(p)show(p);else note.textContent=base;}
+  tiles.forEach(function(t){
+   t.addEventListener("pointermove",function(e){var r=t.getBoundingClientRect();t.style.setProperty("--mx",(e.clientX-r.left)+"px");t.style.setProperty("--my",(e.clientY-r.top)+"px");});
+   t.addEventListener("pointerenter",function(e){if(e.pointerType==="mouse")show(t);});
+   t.addEventListener("pointerleave",function(e){if(e.pointerType==="mouse")rest();});
+   t.addEventListener("focus",function(){show(t);});
+   t.addEventListener("blur",rest);
+   t.addEventListener("click",function(){var on=t.getAttribute("aria-pressed")==="true";tiles.forEach(function(o){o.setAttribute("aria-pressed","false");});if(!on)t.setAttribute("aria-pressed","true");show(t);});
+  });
+ });
+})();
+
+
+</script>
+</body>
+</html>
