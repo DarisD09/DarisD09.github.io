@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Daris Daniel Abad – Data Analyst</title>
+<meta name="claude:search" content="Personal portfolio website for a data analyst. A dark single-page site with a particle-network background, skills tiles, an experience timeline, case studies and two Power BI projects (a data model and a dashboard) with screenshots. Also known as a data analyst portfolio or resume site.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
 <style>
@@ -179,6 +180,48 @@ h1{font:800 clamp(36px,8vw,88px)/1.05 "Bricolage Grotesque","IBM Plex Sans",syst
 .btn.ic svg{width:20px;height:20px;flex:none}
 .btn.ic svg.st{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .mailnote{margin:16px 0 0;color:var(--muted);font-size:16px;user-select:all}
+
+#projects .wrap{max-width:1240px}
+.pj{--e1:rgba(60,196,180,.2);--e2:rgba(60,196,180,.55);--i1:rgba(60,196,180,.04);--i2:rgba(60,196,180,.13);background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:34px 36px;margin-bottom:28px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);animation:edge 5.5s ease-in-out infinite}
+.pj:nth-of-type(2){animation-delay:-2.7s}
+@media (prefers-reduced-motion:reduce){.pj{animation:none;border-color:var(--e1);box-shadow:inset 0 0 14px var(--i1)}}
+.kick{margin:0 0 10px;color:var(--accent);font-size:14px;font-weight:500;letter-spacing:.08em;text-transform:uppercase}
+.pj h3{font-size:clamp(26px,3.4vw,34px);line-height:1.12;margin-bottom:14px}
+.pj .lead{margin:0 0 26px;color:var(--muted);max-width:72ch}
+.kp{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:12px;background:rgba(5,8,22,.45);margin:0 0 28px}
+.kp div{padding:18px 20px;border-right:1px solid var(--line)}
+.kp div:last-child{border-right:0}
+.kp b{display:block;font:800 clamp(24px,3vw,32px)/1.1 "Bricolage Grotesque","IBM Plex Sans",system-ui,sans-serif;color:var(--accent);margin-bottom:6px}
+.kp span{color:var(--muted);font-size:14px;line-height:1.4;display:block}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:0 0 30px}
+.shots figure{margin:0}
+.shots.three{grid-template-columns:repeat(3,1fr);align-items:start}
+.zoom{display:block;width:100%;padding:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff;cursor:zoom-in;appearance:none}
+.zoom img{display:block;width:100%;height:auto}
+.shots figcaption{margin:10px 2px 0;color:var(--muted);font-size:14px;font-style:italic;line-height:1.5}
+.pj h4{margin:24px 0 10px;font-size:17px;font-weight:700;color:var(--accent)}
+.pj ul.pts{list-style:none;margin:0;padding:0}
+.pj ul.pts li{position:relative;padding-left:22px;margin:0 0 10px;max-width:none}
+.pj ul.pts li::before{content:"";position:absolute;left:2px;top:.68em;width:6px;height:6px;border-radius:50%;background:var(--accent)}
+.pj .rec{margin:22px 0 0;font-weight:700}
+.stg{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;list-style:none;margin:0 0 6px;padding:0}
+.stg li{border-top:2px solid var(--line);padding-top:12px}
+.stg .n{display:block;font:700 15px "Bricolage Grotesque","IBM Plex Sans",system-ui,sans-serif;color:var(--accent);margin-bottom:4px}
+.stg b{display:block;font-weight:500;margin-bottom:4px}
+.stg span.d{display:block;color:var(--muted);font-size:15px;line-height:1.5}
+.pj .links{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.sq{border:1px solid var(--line);border-radius:10px;background:rgba(5,8,22,.55);margin:0 0 12px;overflow:hidden}
+.sq summary{cursor:pointer;padding:12px 16px;font-weight:500;list-style:none}
+.sq summary::-webkit-details-marker{display:none}
+.sq summary::before{content:"+";display:inline-block;width:1.2em;color:var(--accent);font-weight:700}
+.sq[open] summary::before{content:"\2212"}
+.sq pre{margin:0;padding:16px 18px;border-top:1px solid var(--line);overflow-x:auto;font:400 14px/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#d6deee;tab-size:2}
+.sq .k{color:#7aa2ff}.sq .s{color:#f2a93b}.sq .c{color:#7d8aa6;font-style:italic}.sq .f{color:#3cc4b4}
+.lb{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;background:rgba(5,8,22,.94);cursor:zoom-out;padding:3vh 3vw}
+.lb.on{display:flex}
+.lb img{max-width:100%;max-height:100%;border-radius:8px;background:#fff}
+@media (max-width:900px){.kp{grid-template-columns:1fr 1fr}.kp div:nth-child(2){border-right:0}.kp div:nth-child(-n+2){border-bottom:1px solid var(--line)}.shots,.shots.three{grid-template-columns:1fr}.stg{grid-template-columns:1fr 1fr}.pj{padding:26px 22px}}
+@media (max-width:520px){.stg{grid-template-columns:1fr}}
 .contact{text-align:left}
 .contact p{max-width:56ch;color:var(--muted);margin:0 0 26px}
 footer{padding:28px 0 40px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
@@ -197,7 +240,7 @@ footer{padding:28px 0 40px;border-top:1px solid var(--line);color:var(--muted);f
 })();
 </script>
 <canvas id="net" aria-hidden="true"></canvas>
-<header class="nav"><div class="navin"><a class="logo" href="#top" aria-label="Back to top">DD.</a><nav aria-label="Primary"><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#work">Case studies</a><a href="#contact">Contact</a></nav></div><div id="bar"></div></header>
+<header class="nav"><div class="navin"><a class="logo" href="#top" aria-label="Back to top">DD.</a><nav aria-label="Primary"><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#work">Case studies</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav></div><div id="bar"></div></header>
 <main>
 <section class="hero" id="top"><div class="wrap">
   <h1>Daris Daniel Abad</h1>
@@ -407,6 +450,221 @@ footer{padding:28px 0 40px;border-top:1px solid var(--line);color:var(--muted);f
   </div>
 </div></section>
 
+<section id="projects"><div class="wrap">
+  <div class="xhead"><h2 class="h2i"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 3 8l9 5 9-5z"/><path d="m3 13 9 5 9-5"/></svg>Projects</h2>
+  <p>Three projects: an SQL and Power BI analysis of outbound calling, a data model, and the dashboard built on top of it.</p></div>
+
+  <article class="pj" id="model">
+    <p class="kick">Data modeling · Power BI · Power Query · DAX</p>
+    <h3>Commercial performance data model</h3>
+    <p class="lead">What happens when 23 disconnected tables, with duplicate yearly order tables, orphan lookup sheets and unnamed columns, have to answer one business question reliably?</p>
+    <div class="kp">
+      <div><b>23 → 12</b><span>Source tables rebuilt as fact and dimension tables</span></div>
+      <div><b>6 + 6</b><span>Fact tables and dimension tables in a star schema</span></div>
+      <div><b>3</b><span>Dedicated measure tables for KPIs, bar charts and YoY</span></div>
+      <div><b>1</b><span>Shared date table, plus a region-based security table</span></div>
+    </div>
+    <div class="shots">
+      <figure><button class="zoom" type="button" data-full="proj-model-before.jpg" aria-label="Enlarge: Data model before: 23 loosely connected tables"><img src="proj-model-before.jpg" alt="Data model before: 23 loosely connected tables" loading="lazy"></button><figcaption>Before: 23 tables, including separate ORDERS_2025 and ORDERS_2026, lookup sheets with unnamed columns, and few clean relationships.</figcaption></figure>
+      <figure><button class="zoom" type="button" data-full="proj-model-after.jpg" aria-label="Enlarge: Data model after: star schema with fact and dimension tables"><img src="proj-model-after.jpg" alt="Data model after: star schema with fact and dimension tables" loading="lazy"></button><figcaption>After: a star schema of fact and dimension tables around a shared date table, with measures kept in their own tables.</figcaption></figure>
+    </div>
+    <h4>How I approached it</h4>
+    <ol class="stg">
+      <li><span class="n">01</span><b>Filter data</b><span class="d">Keep only the columns, rows and date ranges the analysis needs, as early as possible.</span></li>
+      <li><span class="n">02</span><b>Clean data</b><span class="d">Fix quality problems: duplicates, stray spaces, text case, data types and missing values.</span></li>
+      <li><span class="n">03</span><b>Transform data</b><span class="d">Reshape and combine tables with merges, appends, custom columns and grouping.</span></li>
+      <li><span class="n">04</span><b>Clean up</b><span class="d">Rename tables and columns, put them in a logical order and verify the data types.</span></li>
+    </ol>
+    <h4>What this shows</h4>
+    <ul class="pts">
+      <li>Consolidated the separate 2025 and 2026 order tables and the scattered lookup sheets into six fact tables and six dimension tables.</li>
+      <li>Standardized naming with dim_ and fact_ prefixes, consistent column names (for example CustomerName became Customer_Name) and surrogate keys such as Product_Key, Geo_Key and Campaign_Key.</li>
+      <li>Connected the fact tables to a shared date table so the same time logic drives every year-over-year comparison.</li>
+      <li>Moved measures into dedicated tables, so the report logic is easy to find and reuse.</li>
+      <li>Added a region-based security table linked to the customer dimension.</li>
+    </ul>
+    <p class="rec">Why it matters: every report starts from the same definitions, and the dashboard below is built directly on this model.</p>
+    <ul class="tags"><li>Power BI</li><li>Power Query</li><li>DAX</li><li>Star schema</li><li>Data cleaning</li></ul>
+    <div class="links"><a class="btn p" href="https://github.com/DarisD09/Commercial-Performance-Dashboard" target="_blank" rel="noopener">View repository</a></div>
+  </article>
+
+  <article class="pj" id="dashboard">
+    <p class="kick">Business intelligence · Power BI</p>
+    <h3>Commercial performance dashboard</h3>
+    <p class="lead">Which regions are growing, which categories and customers drive sales, and what is inside each order?</p>
+    <div class="kp">
+      <div><b>$526.6K</b><span>Total revenue</span></div>
+      <div><b>$194.4K</b><span>Total profit</span></div>
+      <div><b>36.92%</b><span>Profit margin</span></div>
+      <div><b>80</b><span>Orders analyzed</span></div>
+    </div>
+    <div class="shots">
+      <figure><button class="zoom" type="button" data-full="proj-overview.jpg" aria-label="Enlarge: Dashboard overview page"><img src="proj-overview.jpg" alt="Dashboard overview page" loading="lazy"></button><figcaption>Overview page: KPI cards with month and year comparisons, regional mix, monthly trend, and top cities, companies and categories (date filter applied).</figcaption></figure>
+      <figure><button class="zoom" type="button" data-full="proj-orders.jpg" aria-label="Enlarge: Dashboard order details page"><img src="proj-orders.jpg" alt="Dashboard order details page" loading="lazy"></button><figcaption>Order Details page: region growth 2026 vs 2025, category share, and an order-line table with status and profit-margin bars, filtered by year, month and region.</figcaption></figure>
+    </div>
+    <h4>What this shows</h4>
+    <ul class="pts">
+      <li>A two-page layout: an executive Overview and an Order Details page for drilling into individual order lines, with navigation buttons and a filter panel.</li>
+      <li>KPI cards compare each measure with last month and last year. Cost is colored the opposite way, so a drop in COGS reads as good news.</li>
+      <li>Total sales were roughly flat from 2025 to 2026, but the regional mix moved sharply: Europe grew 172.8% and Latin America 70.3%, while Middle East fell 42.7%, Asia Pacific 42.6% and North America 19.6%.</li>
+      <li>Revenue is not tied to one account or place: the top city is under 8% of sales, and the top five customers make up about 26% of revenue in the filtered view.</li>
+      <li>Electronics leads categories at 24.9% of sales. The other main categories sit between about 14% and 19%.</li>
+    </ul>
+    <p class="rec">What I'd recommend: protect the momentum in Europe and Latin America, and investigate why Middle East, Asia Pacific and North America declined, since Middle East is still the largest region by overall share.</p>
+    <ul class="tags"><li>Power BI</li><li>DAX</li><li>Data modeling</li><li>KPI design</li><li>Dashboard design</li></ul>
+    <div class="links"><a class="btn p" href="https://github.com/DarisD09/Commercial-Performance-Dashboard" target="_blank" rel="noopener">View repository</a></div>
+  </article>
+
+  <article class="pj" id="outbound">
+    <p class="kick">Operational analytics · SQL · Power BI · DAX</p>
+    <h3>Outbound contact center performance and efficiency</h3>
+    <p class="lead">Why does agent productivity look uneven, when are customers actually reachable, and do differences between teams reflect skill or opportunity?</p>
+    <div class="kp">
+      <div><b>~12%</b><span>Of dialing attempts reached a live customer</span></div>
+      <div><b>13–16%</b><span>Contact rate between 10 AM and 3 PM, the peak window</span></div>
+      <div><b>3–4%</b><span>Contact rate after 8 PM, about 4–5× lower</span></div>
+      <div><b>2×+</b><span>Team 2 contact rate (26–27%) vs Team 1 (12–13%)</span></div>
+    </div>
+    <div class="shots three">
+      <figure><button class="zoom" type="button" data-full="proj-out-contact.jpg" aria-label="Enlarge: Outbound contactability breakdown donut chart"><img src="proj-out-contact.jpg" alt="Outbound contactability breakdown donut chart" loading="lazy"></button><figcaption>Contactability breakdown: 56.15% Not Contacted, 28.72% Other, 12.07% Contacted and 3.06% Technical Error. Reachability, not agent effort, is the bottleneck.</figcaption></figure>
+      <figure><button class="zoom" type="button" data-full="proj-out-hour.jpg" aria-label="Enlarge: Live customer contact rate by hour of day line chart"><img src="proj-out-hour.jpg" alt="Live customer contact rate by hour of day line chart" loading="lazy"></button><figcaption>Contact rate by hour: steady at roughly 13–16% through the day, then a sharp drop to about 3–4% after 8 PM.</figcaption></figure>
+      <figure><button class="zoom" type="button" data-full="proj-out-team.jpg" aria-label="Enlarge: Team contact rate comparison bar chart"><img src="proj-out-team.jpg" alt="Team contact rate comparison bar chart" loading="lazy"></button><figcaption>Team contact rate: Team 2 at 26.8% vs Team 1 at 12.7%, so the gap likely reflects contact opportunity, not just skill.</figcaption></figure>
+    </div>
+    <h4>What this shows</h4>
+    <ul class="pts">
+      <li>Normalized dozens of call wrap-up codes into four categories (Contacted, Not Contacted, Technical Errors and Other) so attempts could be compared fairly.</li>
+      <li>Found that the call duration field was unreliable, since it implied sub-second average conversations, and left talk time out instead of reporting misleading numbers.</li>
+      <li>Showed that the main bottleneck is reachability, not agent productivity, because adding dialing volume alone would mostly add calls that never connect to a live person.</li>
+      <li>Showed that team differences are largely driven by contact opportunity such as lead allocation, dialing windows and campaign assignment, so comparing raw conversion totals would be misleading.</li>
+      <li>Wrote three SQL analyses: overall contactability, contactability by hour, and contact rate by team.</li>
+      <li>Called out a data limit openly: conversions share no ID with calls, so agent effectiveness is inferred and not measured.</li>
+    </ul>
+    <h4>The SQL behind it</h4>
+    <details class="sq" open><summary>1. Contactability: cleaning and categorizing wrap-up codes</summary><pre><code class="sql">-- Contactability analysis
+WITH clean_calls AS (
+    SELECT
+        LOWER(
+            COALESCE(
+                NULLIF(TRIM(last_wrap_up), &#x27;&#x27;),
+                TRIM(wrap_up)
+            )
+        ) AS call_status
+    FROM
+        calls
+),
+categorized_calls AS (
+    SELECT
+        CASE
+            WHEN call_status IN ( &#x27;customer contacted&#x27;,&#x27;resolved&#x27;,&#x27;answered&#x27;,&#x27;transfer&#x27; )
+                THEN &#x27;Contacted&#x27;
+            WHEN call_status IN ( &#x27;no answer&#x27;,&#x27;voicemail&#x27;,&#x27;busy&#x27;,&#x27;out of service&#x27; )
+                THEN &#x27;Not Contacted&#x27;
+            WHEN call_status LIKE &#x27;system error%&#x27;
+              OR call_status LIKE &#x27;%skipped%&#x27;
+              OR call_status LIKE &#x27;%throttled%&#x27;
+              OR call_status = &#x27;fax&#x27;
+                THEN &#x27;Technical Errors&#x27;
+            ELSE &#x27;Other&#x27;
+        END AS call_category
+    FROM clean_calls
+)
+SELECT
+    call_category,
+    COUNT(*) AS total_calls,
+    ROUND(
+        100.0 * COUNT(*) / SUM(COUNT(*)) OVER (),
+        2
+    ) AS percentage
+FROM
+    categorized_calls
+GROUP BY
+    call_category
+ORDER BY
+    total_calls DESC;</code></pre></details>
+    <details class="sq"><summary>2. Contact rate by hour of day</summary><pre><code class="sql">-- Contact rate by hour of day
+SELECT
+    EXTRACT(hour FROM date_ts) AS hour,
+    COUNT(*) AS total_calls,
+    SUM(
+        CASE
+            WHEN lower(COALESCE(NULLIF(last_wrap_up,&#x27;&#x27;), wrap_up)) NOT LIKE &#x27;%voicemail%&#x27;
+             AND lower(COALESCE(NULLIF(last_wrap_up,&#x27;&#x27;), wrap_up)) NOT LIKE &#x27;%no answer%&#x27;
+             AND lower(COALESCE(NULLIF(last_wrap_up,&#x27;&#x27;), wrap_up)) NOT LIKE &#x27;%timeout%&#x27;
+             AND lower(COALESCE(NULLIF(last_wrap_up,&#x27;&#x27;), wrap_up)) NOT LIKE &#x27;%system error%&#x27;
+            THEN 1 ELSE 0
+        END
+    ) AS responded_calls,
+    SUM(
+        CASE
+            WHEN lower(COALESCE(NULLIF(last_wrap_up,&#x27;&#x27;), wrap_up)) LIKE &#x27;%customer contacted%&#x27;
+              OR lower(COALESCE(NULLIF(last_wrap_up,&#x27;&#x27;), wrap_up)) LIKE &#x27;%resolved%&#x27;
+              OR lower(COALESCE(NULLIF(last_wrap_up,&#x27;&#x27;), wrap_up)) LIKE &#x27;%transfer%&#x27;
+              OR lower(COALESCE(NULLIF(last_wrap_up,&#x27;&#x27;), wrap_up)) LIKE &#x27;%answered%&#x27;
+            THEN 1 ELSE 0
+        END
+    ) AS contacted_calls
+FROM
+    calls
+GROUP BY
+    hour
+ORDER BY
+    hour;</code></pre></details>
+    <details class="sq"><summary>3. Contact rate by team</summary><pre><code class="sql">-- Contact rate by team
+WITH base AS (
+  SELECT
+    split_part(users, &#x27; &#x27;, 1) AS team,
+    COALESCE(NULLIF(last_wrap_up,&#x27;&#x27;), wrap_up) AS call_status
+  FROM
+    calls
+)
+SELECT
+  team,
+  COUNT(*) AS total_calls,
+  ROUND(
+    100.0 * AVG(
+      CASE
+        WHEN lower(call_status) NOT LIKE &#x27;%voicemail%&#x27;
+         AND lower(call_status) NOT LIKE &#x27;%no answer%&#x27;
+         AND lower(call_status) NOT LIKE &#x27;%timeout%&#x27;
+         AND lower(call_status) NOT LIKE &#x27;%system error%&#x27;
+        THEN 1 ELSE 0
+      END
+    )::numeric, 1
+  ) AS response_rate,
+  ROUND(
+    100.0 * AVG(
+      CASE
+        WHEN lower(call_status) LIKE &#x27;%customer contacted%&#x27;
+          OR lower(call_status) LIKE &#x27;%resolved%&#x27;
+          OR lower(call_status) LIKE &#x27;%transfer%&#x27;
+          OR lower(call_status) LIKE &#x27;%answered%&#x27;
+        THEN 1 ELSE 0
+      END
+    )::numeric, 1
+  ) AS contact_rate,
+  ROUND(
+    COUNT(*) * AVG(
+      CASE
+        WHEN lower(call_status) LIKE &#x27;%customer contacted%&#x27;
+          OR lower(call_status) LIKE &#x27;%resolved%&#x27;
+          OR lower(call_status) LIKE &#x27;%transfer%&#x27;
+          OR lower(call_status) LIKE &#x27;%answered%&#x27;
+        THEN 1 ELSE 0
+      END
+    )::numeric
+  ) AS effective_contacts
+FROM
+    base
+WHERE
+    team IN (&#x27;T1&#x27;,&#x27;T2&#x27;)
+GROUP BY
+    team;</code></pre></details>
+    <p class="rec">What I'd recommend: concentrate dialing between 10 AM and 3 PM, cut late-evening blocks, clean phone lists and limit retries on unreachable contacts, and add a unique call and lead ID so conversions can be linked to calls.</p>
+    <ul class="tags"><li>SQL</li><li>Power BI</li><li>DAX</li><li>Git &amp; GitHub</li><li>Operational analytics</li></ul>
+    <div class="links"><a class="btn p" href="https://github.com/DarisD09/Outbound-Contact-Center-Performance-Efficiency-Analysis" target="_blank" rel="noopener">View repository</a></div>
+  </article>
+</div></section>
+
 <section class="beyond" id="beyond"><div class="wrap">
   <h2><svg class="spark" viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 4l1.8 5.2L17 11l-5.2 1.8L10 18l-1.8-5.2L3 11l5.2-1.8z"/><path d="M19 3v4M17 5h4"/><path d="M19 17v4M17 19h4"/></svg>Beyond the Data</h2>
   <p class="bl">The principles and interests that shape how I work.</p>
@@ -482,6 +740,28 @@ var CONTACT={email:"darisdnl@gmail.com",linkedin:"https://www.linkedin.com/in/da
 })();
 
 
+(function(){
+ var KW=/\b(WITH|AS|SELECT|FROM|WHERE|GROUP BY|ORDER BY|CASE|WHEN|THEN|ELSE|END|AND|OR|NOT|IN|LIKE|OVER|DESC|ASC)\b/g;
+ var FN=/\b(COUNT|SUM|AVG|ROUND|COALESCE|NULLIF|TRIM|LOWER|lower|EXTRACT|split_part)(?=\()/g;
+ function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
+ document.querySelectorAll("code.sql").forEach(function(el){
+  var out=el.textContent.split("\n").map(function(line){
+   var i=line.indexOf("--"),cm="";if(i>-1){cm=line.slice(i);line=line.slice(0,i);}
+   var parts=line.split(/('[^']*')/);
+   var h=parts.map(function(p,n){if(n%2)return '<span class="s">'+esc(p)+'</span>';return esc(p).replace(FN,'<span class="f">$1</span>').replace(KW,'<span class="k">$1</span>');}).join("");
+   return h+(cm?'<span class="c">'+esc(cm)+'</span>':"");
+  }).join("\n");
+  el.innerHTML=out;
+ });
+})();
+(function(){
+ var lb=document.createElement("div");lb.className="lb";lb.setAttribute("role","dialog");lb.setAttribute("aria-label","Enlarged image");
+ var im=document.createElement("img");im.alt="";lb.appendChild(im);document.body.appendChild(lb);
+ function close(){lb.classList.remove("on");}
+ document.querySelectorAll(".zoom").forEach(function(b){b.addEventListener("click",function(){im.src=b.getAttribute("data-full");im.alt=b.querySelector("img").alt;lb.classList.add("on");});});
+ lb.addEventListener("click",close);
+ addEventListener("keydown",function(e){if(e.key==="Escape")close();});
+})();
 </script>
 </body>
 </html>
